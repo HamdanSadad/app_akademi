@@ -1,0 +1,12 @@
+[2025-11-24 09:51:46] save_image error: Duplicate column name 'matakuliah_id'
+#0 C:\xampp\htdocs\pert7\absensi\save_image.php(62): mysqli_query(Object(mysqli), 'ALTER TABLE abs...')
+#1 {main}
+[2025-11-24 09:52:30] save_image error: Duplicate column name 'matakuliah_id'
+#0 C:\xampp\htdocs\pert7\absensi\save_image.php(62): mysqli_query(Object(mysqli), 'ALTER TABLE abs...')
+#1 {main}
+[2025-11-24 09:52:50] save_image error: Duplicate column name 'matakuliah_id'
+#0 C:\xampp\htdocs\pert7\absensi\save_image.php(62): mysqli_query(Object(mysqli), 'ALTER TABLE abs...')
+#1 {main}
+[2025-11-26 13:21:29] save_image error: Duplicate column name 'matakuliah_id'
+#0 C:\xampp\htdocs\pert7\absensi\save_image.php(62): mysqli_query(Object(mysqli), 'ALTER TABLE abs...')
+#1 {main}

@@ -1,0 +1,46 @@
+:root{
+  --brand-red:#c62828;
+  --brand-blue:#1565c0;
+  --brand-white:#ffffff;
+  --muted:#f6f7f9;
+}
+body.app-body{background:var(--muted);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;color:#213547}
+.navbar-brand{font-weight:700;color:var(--brand-white)!important}
+.card-modern{border-radius:12px;box-shadow:0 10px 30px rgba(33,53,71,0.07);border:0;background:#fff}
+.btn-primary{background:linear-gradient(90deg,var(--brand-blue),#0b63c6);border-color:var(--brand-blue)}
+.btn-danger{background:linear-gradient(90deg,var(--brand-red),#b71c1c);border-color:var(--brand-red)}
+.accent-bar{height:6px;background:linear-gradient(90deg,var(--brand-red),var(--brand-blue));border-radius:6px;margin-bottom:12px}
+.table thead th{background:linear-gradient(90deg, rgba(21,101,192,0.08), rgba(198,40,40,0.04));}
+.sidebar-custom{background:var(--brand-white);border-right:1px solid #e9ecef;padding-top:20px}
+.topcard{display:flex;gap:12px;align-items:center}
+.topcard .kpi{flex:1;padding:16px}
+.img-thumb{height:56px;border-radius:6px;border:1px solid #eee}
+.text-brand{color:var(--brand-blue)}
+.logo-box{background:var(--brand-red);color:var(--brand-white);padding:8px 12px;border-radius:8px;font-weight:700}
+
+/* small utilities */
+.brand-gradient{background:linear-gradient(90deg,var(--brand-red),var(--brand-blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.app-navbar{background:var(--brand-blue);color:var(--brand-white)}
+.app-navbar .nav-link{color:rgba(255,255,255,0.9)}
+.app-navbar .nav-link:hover{color:#fff}
+.card-hero{padding:24px;border-radius:12px;background:linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);box-shadow:0 8px 24px rgba(21,101,192,0.06)}
+
+/* responsive tweaks */
+@media (max-width:768px){
+  .topcard{flex-direction:column}
+}
+
+/* make buttons more rounded */
+.btn{border-radius:10px}
+
+/* login */
+.login-card{max-width:420px;margin:auto}
+.brand-mark{display:inline-flex;align-items:center;gap:8px}
+.brand-mark .logo-dot{width:38px;height:38px;border-radius:8px;background:var(--brand-red);display:inline-block}
+.small-muted{color:#6b7c93;font-size:0.9rem}
+
+/* footer */
+.app-footer{padding:16px 0;color:#6b7c93}
+
+/* thumbnails */
+.thumb-sm{height:44px;border-radius:8px;object-fit:cover}
